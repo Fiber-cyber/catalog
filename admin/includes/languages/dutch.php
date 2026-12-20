@@ -13,7 +13,7 @@
 
 */
 
-// look in your $PATH_LOCALE/locale dictionary for available locales..
+// look in your $PATH_LOCALE/locale directory for available locales..
 // Array examples which should work on all servers:
 // 'en_US.UTF-8', 'en_US.UTF8', 'enu_usa'
 // 'en_GB.UTF-8', 'en_GB.UTF8', 'eng_gb'
