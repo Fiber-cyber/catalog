@@ -13,7 +13,7 @@
 
 */
 
-// look in your $PATH_LOCALE/locale direcvanry for available locales..
+// look in your $PATH_LOCALE/locale dictionary for available locales..
 // Array examples which should work on all servers:
 // 'en_US.UTF-8', 'en_US.UTF8', 'enu_usa'
 // 'en_GB.UTF-8', 'en_GB.UTF8', 'eng_gb'
@@ -112,7 +112,7 @@ const SPLIT_PAGES = 'Selecteer Pagina';
 const TEXT_DEFAULT = 'standaard';
 const TEXT_SET_DEFAULT = 'Stel in als standaard';
 
-const TEXT_NONE = '--geen----';
+const TEXT_NONE = '--geen--';
 const TEXT_TOP = 'Top';
 const TEXT_ALL = 'Alle';
 
@@ -151,4 +151,4 @@ const CP_AVAILABLE_VERBS = 'Beschikbare commando\'s';
 const CP_VERB_SUBJECTS = 'Commando\'s: %s';
 const CP_VERB_SUBJECT_NOT_FOUND = 'Commando niet gevonden: %s %s';
 const CP_INCOMPLETE_COMMAND = 'Commando niet kompleet: %s';
-const CP_INVALID_COMMAND = 'Ongeldige commando';
+const CP_INVALID_COMMAND = 'Ongeldig commando';
