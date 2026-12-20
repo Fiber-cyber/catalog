@@ -150,5 +150,5 @@ const ADDONS_PRO = 'PRO';
 const CP_AVAILABLE_VERBS = 'Beschikbare commando\'s';
 const CP_VERB_SUBJECTS = 'Commando\'s: %s';
 const CP_VERB_SUBJECT_NOT_FOUND = 'Commando niet gevonden: %s %s';
-const CP_INCOMPLETE_COMMAND = 'Commando niet kompleet: %s';
+const CP_INCOMPLETE_COMMAND = 'Commando niet compleet: %s';
 const CP_INVALID_COMMAND = 'Ongeldig commando';
