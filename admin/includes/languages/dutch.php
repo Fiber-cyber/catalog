@@ -36,10 +36,11 @@ const TITLE = 'Phoenix Cart - Beheer';
 
 // header text in includes/hooks/admin/siteWide/hMenu.php
 const HEADER_TITLE_ONLINE_CATALOG = '<span class="text-dark-emphasis"><i class="fas fa-arrow-up-right-from-square me-1" aria-hidden="true" title="Je Shop"></i>Je Shop</span>';
-const HEADER_TITLE_PHOENIX_CLUB = '<span class="text-dark-emphasis"><i class="fas fa-arrow-up-right-from-square me-1" aria-hidden="true" title="Ontmoet andere winkeliers in het support forum."></i><span class="d-none d-md-inline">Support Forum</span></span>';
-const HEADER_TITLE_PHOENIX_WIKI = '<span class="text-dark-emphasis"><i class="fas fa-arrow-up-right-from-square me-1" aria-hidden="true" title="Handleiding"></i><span class="d-none d-md-inline">Handleiding</span></span>';
-const HEADER_TITLE_CERTIFIED_DEVELOPERS = '<span class="text-dark-emphasis"><i class="fas fa-arrow-up-right-from-square me-1" aria-hidden="true" title="Partners"></i><span class="d-none d-md-inline">Gecertificeerde Partners</span></span>';
-const HEADER_TITLE_CERTIFIED_ADDONS = '<span class="text-dark-emphasis"><i class="fas fa-arrow-up-right-from-square me-1" aria-hidden="true" title="Geef je winkel een boost met Add-ons"></i><span class="d-none d-md-inline">Add-ons</span></span>';
+const HEADER_TITLE_EXTERNAL_LINKS = 'Nuttige bronnen';
+const HEADER_TITLE_PHOENIX_CLUB = '<span class="text-dark-emphasis"><i class="fas fa-arrow-up-right-from-square me-1" aria-hidden="true" title="Ontmoet andere winkeleigenaren in het ondersteuningsforum"></i>Support Forum</span>';
+const HEADER_TITLE_PHOENIX_WIKI = '<span class="text-dark-emphasis"><i class="fas fa-arrow-up-right-from-square me-1" aria-hidden="true" title="User Guide"></i>Gebruikershandleiding</span>';
+const HEADER_TITLE_CERTIFIED_DEVELOPERS = '<span class="text-dark-emphasis"><i class="fas fa-arrow-up-right-from-square me-1" aria-hidden="true" title="Partners"></i>Gecertificeerde Partners</span>';
+const HEADER_TITLE_CERTIFIED_ADDONS = '<span class="text-dark-emphasis"><i class="fas fa-arrow-up-right-from-square me-1" aria-hidden="true" title="Geef je winkel een boost met add-ons"></i>Add-ons</span>';
 const HEADER_TITLE_LOGOFF = '<i class="fas fa-lock me-1" aria-hidden="true" title="Uitloggen"></i><span class="border-bottom border-danger">%s, veilig uitloggen</span>';
 
 // images
