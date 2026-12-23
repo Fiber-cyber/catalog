@@ -19,7 +19,7 @@ const PAGE_TITLE = <<<'PT'
   </div>
   <div>
     <h1 class="display-6 mb-1">Je dashboard</h1>
-    <p class="fs-6 text-muted mb-0">Welkom terug <span class="text-decoration-underline link-offset-3">%s</span> - Dit is het actuele overzicht van je shop.</p>
+    <p class="fs-6 text-muted mb-0">Welkom terug <span class="text-decoration-underline link-offset-3">%s</span> - dit is het actuele overzicht van je shop.</p>
   </div>
 </div>
 PT;
