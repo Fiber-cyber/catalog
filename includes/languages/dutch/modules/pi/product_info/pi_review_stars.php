@@ -11,7 +11,7 @@
 */
 
   const PI_REVIEW_STARS_TITLE         = 'Review Sterren & Link';
-  const PI_REVIEW_STARS_DESCRIPTION   = 'Toont sterren, het aantal recensies en een link om een ​​recensie te schrijven.<div class="alert alert-info">Dit is een submodule voor gebruik met het &pi; systeem.</div>';
+  const PI_REVIEW_STARS_DESCRIPTION   = 'Toont sterren, het aantal recensies en een link om een recensie te schrijven.<div class="alert alert-info">Dit is een submodule voor gebruik met het &pi; systeem.</div>';
 
   const PI_REVIEW_STARS_COUNT = '%s Beoordelingen';
   const PI_REVIEW_STARS_COUNT_ONE = '%s Beoordeling';
