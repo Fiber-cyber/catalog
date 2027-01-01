@@ -45,7 +45,3 @@ const TEXT_SORT_BY = 'Sorteer op ';
 const LISTING_SORT_DOWN = '%s <i class="fas fa-level-down-alt text-primary"></i>';
 const LISTING_SORT_UP = '%s <i class="fas fa-level-up-alt text-primary"></i>';
 const LISTING_SORT_UNSELECTED = '%s <i class="fas fa-level-up-alt text-secondary"></i>';
-
-// brand filter
-const LISTING_BRAND_ALL = 'Show all products';
-const LISTING_BRAND_FILTER = 'Show products from %s only';
