@@ -10,15 +10,15 @@
   Released under the GNU General Public License
 */
 
-const TEXT_DISPLAY_NUMBER_OF_PRODUCTS = 'Weergeven <strong>%d</strong> tot <strong>%d</strong> (of <strong>%d</strong> artikelen)';
+const TEXT_DISPLAY_NUMBER_OF_PRODUCTS = 'Weergeven <strong>%d</strong> tot <strong>%d</strong> (van <strong>%d</strong> artikelen)';
 
 const PREVNEXT_TITLE_FIRST_PAGE = 'Eerste pagina';
 const PREVNEXT_TITLE_PREVIOUS_PAGE = 'Vorige Pagina';
 const PREVNEXT_TITLE_NEXT_PAGE = 'Volgende Pagina';
 const PREVNEXT_TITLE_LAST_PAGE = 'Laatste Pagina';
 const PREVNEXT_TITLE_PAGE_NO = 'Pagina %d';
-const PREVNEXT_TITLE_PREV_SET_OF_NO_PAGE = 'Vorige set van % d pagina\'s';
-const PREVNEXT_TITLE_NEXT_SET_OF_NO_PAGE = 'Volgende set van % d pagina\'s';
+const PREVNEXT_TITLE_PREV_SET_OF_NO_PAGE = 'Vorige set van %d pagina\'s';
+const PREVNEXT_TITLE_NEXT_SET_OF_NO_PAGE = 'Volgende set van %d pagina\'s';
 const PREVNEXT_BUTTON_FIRST = '&lt;&lt;Eerste';
 const PREVNEXT_BUTTON_PREV = '[&lt;&lt;&nbsp;Vorige]';
 const PREVNEXT_BUTTON_NEXT = '[Volgende&nbsp;&gt;&gt;]';
